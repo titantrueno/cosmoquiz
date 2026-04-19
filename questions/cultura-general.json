@@ -1,0 +1,288 @@
+{
+  "name": "Cultura Galáctica",
+  "description": "Un poquito de todo: ciencia, geografía, historia, naturaleza y más.",
+  "emoji": "🌍",
+  "color": "green",
+  "questions": [
+    {
+      "type": "so",
+      "category": "Planetas",
+      "question": "¿Cuál es el planeta más cercano al Sol?",
+      "options": ["Mercurio", "Venus", "Marte", "Tierra"],
+      "answer": "Mercurio",
+      "explain": "Mercurio es el primer planeta del Sistema Solar."
+    },
+    {
+      "type": "so",
+      "category": "Planetas",
+      "question": "¿Cuál es el planeta rojo?",
+      "options": ["Marte", "Júpiter", "Saturno", "Venus"],
+      "answer": "Marte",
+      "explain": "Marte se ve rojizo por el óxido de hierro de su superficie."
+    },
+    {
+      "type": "so",
+      "category": "Astronomía",
+      "question": "¿Qué objeto gira alrededor de la Tierra?",
+      "options": ["La Luna", "El Sol", "Marte", "Venus"],
+      "answer": "La Luna",
+      "explain": "La Luna es el satélite natural de la Tierra."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿Cuál es el continente más grande?",
+      "options": ["Asia", "África", "América", "Europa"],
+      "answer": "Asia",
+      "explain": "Asia ocupa el 30% de la tierra firme."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿En qué continente está Egipto?",
+      "options": ["África", "Asia", "Europa", "Oceanía"],
+      "answer": "África",
+      "explain": "Egipto está en el norte de África, junto al río Nilo."
+    },
+    {
+      "type": "so",
+      "category": "Banderas",
+      "question": "¿De qué país es la bandera roja y amarilla con un escudo?",
+      "options": ["España", "Francia", "Italia", "Portugal"],
+      "answer": "España",
+      "explain": "La bandera de España tiene franjas roja-amarilla-roja con escudo."
+    },
+    {
+      "type": "so",
+      "category": "Cuerpo humano",
+      "question": "¿Cuántos huesos tiene un adulto aproximadamente?",
+      "options": ["206", "150", "300", "500"],
+      "answer": "206",
+      "explain": "Un adulto tiene unos 206 huesos. ¡Los bebés tienen más!"
+    },
+    {
+      "type": "so",
+      "category": "Cuerpo humano",
+      "question": "¿Qué órgano bombea la sangre?",
+      "options": ["El corazón", "El hígado", "El pulmón", "El estómago"],
+      "answer": "El corazón",
+      "explain": "El corazón es un músculo que late sin parar."
+    },
+    {
+      "type": "so",
+      "category": "Animales",
+      "question": "¿Cuál es el animal terrestre más grande?",
+      "options": ["El elefante", "La jirafa", "El rinoceronte", "El león"],
+      "answer": "El elefante",
+      "explain": "El elefante africano puede pesar 6 toneladas."
+    },
+    {
+      "type": "so",
+      "category": "Animales",
+      "question": "¿Cuál es el animal más rápido del mundo?",
+      "options": ["El guepardo", "El tigre", "El caballo", "El águila"],
+      "answer": "El guepardo",
+      "explain": "El guepardo corre hasta 110 km/h."
+    },
+    {
+      "type": "mo",
+      "category": "Animales",
+      "question": "¿Cuáles son mamíferos? (marca todos)",
+      "options": ["perro", "pingüino", "ballena", "tortuga"],
+      "answer": ["perro", "ballena"],
+      "explain": "Los pingüinos son aves y las tortugas son reptiles."
+    },
+    {
+      "type": "so",
+      "category": "Historia",
+      "question": "¿Quién pintó la Mona Lisa?",
+      "options": ["Leonardo da Vinci", "Picasso", "Van Gogh", "Miguel Ángel"],
+      "answer": "Leonardo da Vinci",
+      "explain": "Leonardo da Vinci la pintó alrededor de 1503."
+    },
+    {
+      "type": "so",
+      "category": "Historia",
+      "question": "¿En qué año llegó el ser humano a la Luna por primera vez?",
+      "options": ["1969", "1959", "1979", "2001"],
+      "answer": "1969",
+      "explain": "El Apolo 11 aterrizó en la Luna el 20 de julio de 1969."
+    },
+    {
+      "type": "so",
+      "category": "Ciencia",
+      "question": "¿Qué gas respiramos?",
+      "options": ["Oxígeno", "Helio", "Nitrógeno", "Dióxido de carbono"],
+      "answer": "Oxígeno",
+      "explain": "Necesitamos oxígeno para vivir. (Aunque el aire tiene más nitrógeno.)"
+    },
+    {
+      "type": "so",
+      "category": "Ciencia",
+      "question": "¿A qué temperatura hierve el agua?",
+      "options": ["100 °C", "0 °C", "50 °C", "200 °C"],
+      "answer": "100 °C",
+      "explain": "A nivel del mar, el agua hierve a 100 °C."
+    },
+    {
+      "type": "so",
+      "category": "Ciencia",
+      "question": "¿Qué mide un termómetro?",
+      "options": ["La temperatura", "El peso", "La velocidad", "La altura"],
+      "answer": "La temperatura",
+      "explain": "El termómetro mide lo frío o caliente que está algo."
+    },
+    {
+      "type": "so",
+      "category": "Plantas",
+      "question": "¿Qué proceso usan las plantas para fabricar su alimento?",
+      "options": ["Fotosíntesis", "Digestión", "Respiración", "Evaporación"],
+      "answer": "Fotosíntesis",
+      "explain": "Las plantas usan la luz del sol para hacer fotosíntesis."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿Cuál es el río más largo del mundo?",
+      "options": ["Amazonas", "Nilo", "Misisipi", "Ebro"],
+      "answer": "Amazonas",
+      "explain": "Estudios recientes sitúan al Amazonas como el más largo."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿Cuál es el océano más grande?",
+      "options": ["Pacífico", "Atlántico", "Índico", "Ártico"],
+      "answer": "Pacífico",
+      "explain": "El Pacífico cubre un tercio del planeta."
+    },
+    {
+      "type": "mo",
+      "category": "Colores",
+      "question": "¿Cuáles son colores primarios? (marca todos)",
+      "options": ["rojo", "verde", "azul", "amarillo"],
+      "answer": ["rojo", "azul", "amarillo"],
+      "explain": "En pintura los primarios son rojo, azul y amarillo."
+    },
+    {
+      "type": "so",
+      "category": "Literatura",
+      "question": "¿Quién escribió 'Don Quijote de la Mancha'?",
+      "options": ["Cervantes", "Shakespeare", "Lorca", "Machado"],
+      "answer": "Cervantes",
+      "explain": "Miguel de Cervantes, publicado en 1605."
+    },
+    {
+      "type": "so",
+      "category": "Arte",
+      "question": "¿De qué país es el pintor Pablo Picasso?",
+      "options": ["España", "Francia", "Italia", "Alemania"],
+      "answer": "España",
+      "explain": "Picasso nació en Málaga en 1881."
+    },
+    {
+      "type": "so",
+      "category": "Tecnología",
+      "question": "¿Qué significa 'www'?",
+      "options": ["World Wide Web", "World War Wide", "Web With Wires", "Wide Wi-fi World"],
+      "answer": "World Wide Web",
+      "explain": "World Wide Web = Red mundial de páginas."
+    },
+    {
+      "type": "so",
+      "category": "Deporte",
+      "question": "¿Cada cuántos años se celebran los Juegos Olímpicos?",
+      "options": ["4", "2", "5", "10"],
+      "answer": "4",
+      "explain": "Cada 4 años, alternando verano e invierno."
+    },
+    {
+      "type": "so",
+      "category": "Música",
+      "question": "¿Cuántas cuerdas tiene una guitarra clásica?",
+      "options": ["6", "4", "5", "8"],
+      "answer": "6",
+      "explain": "La guitarra clásica tiene 6 cuerdas."
+    },
+    {
+      "type": "so",
+      "category": "Naturaleza",
+      "question": "¿Qué tipo de agua hay en el mar?",
+      "options": ["salada", "dulce", "mineral", "con gas"],
+      "answer": "salada",
+      "explain": "El agua del mar contiene mucha sal."
+    },
+    {
+      "type": "so",
+      "category": "Astronomía",
+      "question": "¿Cuál es la estrella más cercana a la Tierra?",
+      "options": ["El Sol", "La Estrella Polar", "Sirio", "Alfa Centauri"],
+      "answer": "El Sol",
+      "explain": "El Sol es una estrella y es la más cercana."
+    },
+    {
+      "type": "fill",
+      "category": "Semana",
+      "question": "Lunes, martes, miércoles, ___, viernes",
+      "options": ["jueves", "sábado", "domingo", "juernes"],
+      "answer": "jueves",
+      "explain": "Después del miércoles viene el jueves."
+    },
+    {
+      "type": "so",
+      "category": "Emociones",
+      "question": "Si alguien está llorando, probablemente está…",
+      "options": ["triste", "feliz", "enfadado", "aburrido"],
+      "answer": "triste",
+      "explain": "A veces también lloramos de alegría, pero llorar suele indicar tristeza."
+    },
+    {
+      "type": "mo",
+      "category": "Reciclaje",
+      "question": "¿Qué va al contenedor amarillo? (marca todos)",
+      "options": ["botella de plástico", "lata", "cáscara de plátano", "papel"],
+      "answer": ["botella de plástico", "lata"],
+      "explain": "El amarillo es para plásticos y metales. Papel al azul y orgánico al marrón."
+    },
+    {
+      "type": "so",
+      "category": "Energía",
+      "question": "¿Qué energía produce un panel solar?",
+      "options": ["Eléctrica", "Nuclear", "Mecánica", "Química"],
+      "answer": "Eléctrica",
+      "explain": "Los paneles convierten la luz del sol en electricidad."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿Cuál es la capital de Francia?",
+      "options": ["París", "Berlín", "Roma", "Madrid"],
+      "answer": "París",
+      "explain": "París es la capital y la ciudad de la Torre Eiffel."
+    },
+    {
+      "type": "so",
+      "category": "Geografía",
+      "question": "¿Cuál es la capital de España?",
+      "options": ["Madrid", "Barcelona", "Sevilla", "Valencia"],
+      "answer": "Madrid",
+      "explain": "Madrid es la capital de España."
+    },
+    {
+      "type": "so",
+      "category": "Ciencia",
+      "question": "¿Qué parte de la planta crece bajo tierra normalmente?",
+      "options": ["La raíz", "La hoja", "La flor", "El fruto"],
+      "answer": "La raíz",
+      "explain": "La raíz absorbe agua y nutrientes."
+    },
+    {
+      "type": "fill",
+      "category": "Astronomía",
+      "question": "La Tierra tarda ___ en dar una vuelta al Sol.",
+      "options": ["1 año", "1 día", "1 mes", "10 años"],
+      "answer": "1 año",
+      "explain": "Por eso el año tiene 365 días (o 366 los bisiestos)."
+    }
+  ]
+}

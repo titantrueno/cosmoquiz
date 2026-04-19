@@ -1,0 +1,323 @@
+{
+  "name": "Inglés para aventureros",
+  "description": "Vocabulario y gramática básica en inglés con traducción al español.",
+  "emoji": "🇬🇧",
+  "color": "pink",
+  "questions": [
+    {
+      "type": "so",
+      "category": "Shops",
+      "question": "Where can you buy a dress, trousers and a jumper?",
+      "translation": "¿Dónde puedes comprar un vestido, pantalones y un jersey?",
+      "options": ["clothes shop", "bookshop", "café", "baker's"],
+      "answer": "clothes shop",
+      "explain": "Dresses, trousers and jumpers are clothes. (Vestidos, pantalones y jerséis son ropa.)"
+    },
+    {
+      "type": "so",
+      "category": "Animals",
+      "question": "Which animal says 'meow'?",
+      "translation": "¿Qué animal dice 'meow'?",
+      "options": ["cat", "dog", "cow", "duck"],
+      "answer": "cat",
+      "explain": "Cats say 'meow'. (Los gatos dicen 'miau'.)"
+    },
+    {
+      "type": "so",
+      "category": "Colours",
+      "question": "What colour is the sun?",
+      "translation": "¿De qué color es el sol?",
+      "options": ["yellow", "green", "blue", "purple"],
+      "answer": "yellow",
+      "explain": "The sun is yellow. (El sol es amarillo.)"
+    },
+    {
+      "type": "fill",
+      "category": "Verbs to be",
+      "question": "I ___ a student.",
+      "translation": "Yo ___ estudiante.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "am",
+      "explain": "With 'I' we use 'am'. (Con 'I' se usa 'am'.)"
+    },
+    {
+      "type": "fill",
+      "category": "Verbs to be",
+      "question": "She ___ my sister.",
+      "translation": "Ella ___ mi hermana.",
+      "options": ["is", "am", "are", "be"],
+      "answer": "is",
+      "explain": "With 'she/he/it' we use 'is'. (Con 'she/he/it' se usa 'is'.)"
+    },
+    {
+      "type": "mo",
+      "category": "Fruits",
+      "question": "Which of these are fruits? (Select all correct)",
+      "translation": "¿Cuáles son frutas? (Marca todas las correctas)",
+      "options": ["apple", "banana", "carrot", "strawberry"],
+      "answer": ["apple", "banana", "strawberry"],
+      "explain": "Carrot is a vegetable. (La zanahoria es una verdura.)"
+    },
+    {
+      "type": "so",
+      "category": "Numbers",
+      "question": "How do you say '7' in English?",
+      "translation": "¿Cómo se dice '7' en inglés?",
+      "options": ["seven", "eleven", "eight", "nine"],
+      "answer": "seven",
+      "explain": "7 = seven."
+    },
+    {
+      "type": "so",
+      "category": "Numbers",
+      "question": "How do you say '12' in English?",
+      "translation": "¿Cómo se dice '12' en inglés?",
+      "options": ["twelve", "twenty", "twotwo", "ten-two"],
+      "answer": "twelve",
+      "explain": "12 = twelve."
+    },
+    {
+      "type": "so",
+      "category": "Family",
+      "question": "My mum's brother is my…",
+      "translation": "El hermano de mi madre es mi…",
+      "options": ["uncle", "cousin", "nephew", "grandpa"],
+      "answer": "uncle",
+      "explain": "Uncle = tío."
+    },
+    {
+      "type": "so",
+      "category": "Family",
+      "question": "My dad's daughter is my…",
+      "translation": "La hija de mi padre es mi…",
+      "options": ["sister", "aunt", "mother", "cousin"],
+      "answer": "sister",
+      "explain": "Sister = hermana."
+    },
+    {
+      "type": "fill",
+      "category": "Plurals",
+      "question": "One child, two ___",
+      "translation": "Un niño, dos ___",
+      "options": ["children", "childs", "childrens", "childes"],
+      "answer": "children",
+      "explain": "Plural irregular: child → children."
+    },
+    {
+      "type": "fill",
+      "category": "Plurals",
+      "question": "One mouse, two ___",
+      "translation": "Un ratón, dos ___",
+      "options": ["mice", "mouses", "mices", "mouse"],
+      "answer": "mice",
+      "explain": "Plural irregular: mouse → mice."
+    },
+    {
+      "type": "so",
+      "category": "Food",
+      "question": "Which one do you drink?",
+      "translation": "¿Cuál de estos se bebe?",
+      "options": ["milk", "bread", "cheese", "apple"],
+      "answer": "milk",
+      "explain": "Milk is a drink. (La leche es una bebida.)"
+    },
+    {
+      "type": "mo",
+      "category": "Body",
+      "question": "Which of these are parts of your face? (Select all correct)",
+      "translation": "¿Cuáles son partes de la cara? (Marca todas)",
+      "options": ["eyes", "nose", "knee", "mouth"],
+      "answer": ["eyes", "nose", "mouth"],
+      "explain": "Knee = rodilla, está en la pierna."
+    },
+    {
+      "type": "so",
+      "category": "School",
+      "question": "What do you use to write?",
+      "translation": "¿Qué usas para escribir?",
+      "options": ["a pencil", "a cup", "a pillow", "a spoon"],
+      "answer": "a pencil",
+      "explain": "Pencil = lápiz."
+    },
+    {
+      "type": "so",
+      "category": "Weather",
+      "question": "It's raining. You need a…",
+      "translation": "Está lloviendo. Necesitas un…",
+      "options": ["umbrella", "fan", "swimsuit", "sunglasses"],
+      "answer": "umbrella",
+      "explain": "Umbrella = paraguas."
+    },
+    {
+      "type": "fill",
+      "category": "Have got",
+      "question": "I ___ a big dog.",
+      "translation": "Yo ___ un perro grande.",
+      "options": ["have got", "has got", "am got", "is got"],
+      "answer": "have got",
+      "explain": "Con I/you/we/they usamos 'have got'."
+    },
+    {
+      "type": "fill",
+      "category": "Have got",
+      "question": "He ___ two brothers.",
+      "translation": "Él ___ dos hermanos.",
+      "options": ["has got", "have got", "is got", "are got"],
+      "answer": "has got",
+      "explain": "Con he/she/it usamos 'has got'."
+    },
+    {
+      "type": "so",
+      "category": "Days",
+      "question": "What day comes after Monday?",
+      "translation": "¿Qué día viene después del lunes?",
+      "options": ["Tuesday", "Friday", "Sunday", "Wednesday"],
+      "answer": "Tuesday",
+      "explain": "Monday → Tuesday (lunes → martes)."
+    },
+    {
+      "type": "so",
+      "category": "Months",
+      "question": "Which is the first month of the year?",
+      "translation": "¿Cuál es el primer mes del año?",
+      "options": ["January", "March", "December", "July"],
+      "answer": "January",
+      "explain": "January = enero."
+    },
+    {
+      "type": "mo",
+      "category": "Transport",
+      "question": "Which of these fly? (Select all)",
+      "translation": "¿Cuáles vuelan? (Marca todas)",
+      "options": ["plane", "helicopter", "train", "rocket"],
+      "answer": ["plane", "helicopter", "rocket"],
+      "explain": "Train = tren (no vuela)."
+    },
+    {
+      "type": "so",
+      "category": "Opposites",
+      "question": "Opposite of 'big'?",
+      "translation": "Contrario de 'big' (grande)?",
+      "options": ["small", "tall", "fat", "long"],
+      "answer": "small",
+      "explain": "Small = pequeño."
+    },
+    {
+      "type": "so",
+      "category": "Opposites",
+      "question": "Opposite of 'hot'?",
+      "translation": "Contrario de 'hot' (caliente)?",
+      "options": ["cold", "warm", "cool", "fresh"],
+      "answer": "cold",
+      "explain": "Cold = frío."
+    },
+    {
+      "type": "fill",
+      "category": "Prepositions",
+      "question": "The cat is ___ the box.",
+      "translation": "El gato está ___ la caja.",
+      "options": ["in", "on", "under", "between"],
+      "answer": "in",
+      "explain": "In = dentro de."
+    },
+    {
+      "type": "fill",
+      "category": "Prepositions",
+      "question": "The book is ___ the table.",
+      "translation": "El libro está ___ la mesa.",
+      "options": ["on", "in", "at", "of"],
+      "answer": "on",
+      "explain": "On = encima de."
+    },
+    {
+      "type": "so",
+      "category": "Greetings",
+      "question": "How do you greet someone in the morning?",
+      "translation": "¿Cómo saludas por la mañana?",
+      "options": ["Good morning", "Good night", "Goodbye", "See you"],
+      "answer": "Good morning",
+      "explain": "Good morning = Buenos días."
+    },
+    {
+      "type": "so",
+      "category": "Questions",
+      "question": "How do you ask someone's name?",
+      "translation": "¿Cómo preguntas el nombre?",
+      "options": ["What's your name?", "How old are you?", "Where do you live?", "How are you?"],
+      "answer": "What's your name?",
+      "explain": "What's your name? = ¿Cómo te llamas?"
+    },
+    {
+      "type": "fill",
+      "category": "Present simple",
+      "question": "She ___ chocolate every day.",
+      "translation": "Ella ___ chocolate cada día.",
+      "options": ["eats", "eat", "eating", "ate"],
+      "answer": "eats",
+      "explain": "En present simple con he/she/it añadimos -s."
+    },
+    {
+      "type": "fill",
+      "category": "Present continuous",
+      "question": "Look! The baby ___ (sleep) now.",
+      "translation": "¡Mira! El bebé ___ ahora.",
+      "options": ["is sleeping", "sleeps", "sleep", "sleeping"],
+      "answer": "is sleeping",
+      "explain": "Present continuous: is/are + verbo-ing."
+    },
+    {
+      "type": "so",
+      "category": "Sports",
+      "question": "Which sport uses a racket?",
+      "translation": "¿Qué deporte usa raqueta?",
+      "options": ["tennis", "football", "swimming", "boxing"],
+      "answer": "tennis",
+      "explain": "Tennis = tenis, se juega con raqueta."
+    },
+    {
+      "type": "so",
+      "category": "Animals",
+      "question": "Which animal lives in the sea?",
+      "translation": "¿Qué animal vive en el mar?",
+      "options": ["dolphin", "lion", "eagle", "cow"],
+      "answer": "dolphin",
+      "explain": "Dolphin = delfín."
+    },
+    {
+      "type": "mo",
+      "category": "House",
+      "question": "Which rooms are in a house? (Select all)",
+      "translation": "¿Qué habitaciones hay en una casa? (Marca todas)",
+      "options": ["kitchen", "bedroom", "airport", "bathroom"],
+      "answer": ["kitchen", "bedroom", "bathroom"],
+      "explain": "Airport = aeropuerto, no está en una casa."
+    },
+    {
+      "type": "so",
+      "category": "Adjectives",
+      "question": "A ___ elephant. (huge)",
+      "translation": "Un elefante ___ (enorme).",
+      "options": ["big", "tiny", "small", "thin"],
+      "answer": "big",
+      "explain": "Huge = muy grande → 'big'."
+    },
+    {
+      "type": "so",
+      "category": "Shops",
+      "question": "Where can you buy bread?",
+      "translation": "¿Dónde se compra pan?",
+      "options": ["baker's", "bookshop", "pharmacy", "toy shop"],
+      "answer": "baker's",
+      "explain": "Baker's = panadería."
+    },
+    {
+      "type": "so",
+      "category": "Food",
+      "question": "Which is a dessert?",
+      "translation": "¿Cuál es un postre?",
+      "options": ["ice cream", "pasta", "soup", "salad"],
+      "answer": "ice cream",
+      "explain": "Ice cream = helado."
+    }
+  ]
+}

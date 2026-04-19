@@ -1,0 +1,658 @@
+{
+  "name": "Harry Potter Quiz",
+  "description": "Preguntas de Harry Potter",
+  "emoji": "😵‍",
+  "color": "red",
+  "questions": [
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿En qué número de Privet Drive vivían los Dursley?",
+      "options": [
+        "Número 4",
+        "Número 10",
+        "Número 12",
+        "Número 7"
+      ],
+      "answer": "Número 4",
+      "explain": "El señor y la señora Dursley vivían en el número 4 de Privet Drive."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Qué objeto utiliza Dumbledore para apagar las luces de Privet Drive?",
+      "options": [
+        "Varita",
+        "Apagador",
+        "Desiluminador",
+        "Farol mágico"
+      ],
+      "answer": "Apagador",
+      "explain": "Dumbledore utiliza un objeto parecido a un encendedor de plata llamado Apagador."
+    },
+    {
+      "type": "so",
+      "category": "Criaturas",
+      "question": "¿En qué animal se transforma la profesora McGonagall?",
+      "options": [
+        "Búho",
+        "Perro",
+        "Gato",
+        "León"
+      ],
+      "answer": "Gato",
+      "explain": "La profesora McGonagall es vista inicialmente como un gato atigrado que lee un plano."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Cómo se llama el hijo de los Dursley?",
+      "options": [
+        "Harold",
+        "Dudley",
+        "Harvey",
+        "Pierce"
+      ],
+      "answer": "Dudley",
+      "explain": "Dudley es el primo de Harry y el único hijo del matrimonio Dursley."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Cómo llaman los magos a las personas no mágicas?",
+      "options": [
+        "Simples",
+        "Mundanos",
+        "Muggles",
+        "Normales"
+      ],
+      "answer": "Muggles",
+      "explain": "Muggle es el término que usan los magos para referirse a la gente común."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Quién entrega a Harry a los Dursley cuando es un bebé?",
+      "options": [
+        "Snape",
+        "Dumbledore",
+        "Hagrid",
+        "Sirius Black"
+      ],
+      "answer": "Hagrid",
+      "explain": "Hagrid llega volando en una moto para entregar al bebé Harry a Dumbledore."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué profesor de Hogwarts da clases de Pociones?",
+      "options": [
+        "Quirrell",
+        "Snape",
+        "Flitwick",
+        "Binns"
+      ],
+      "answer": "Snape",
+      "explain": "El profesor Snape es el encargado de la materia de Pociones, aunque desea el puesto de Defensa Contra las Artes Oscuras."
+    },
+    {
+      "type": "so",
+      "category": "Quidditch",
+      "question": "¿Cuál es la pelota más pequeña y difícil de atrapar en el Quidditch?",
+      "options": [
+        "Quaffle",
+        "Bludger",
+        "Snitch dorada",
+        "Bala"
+      ],
+      "answer": "Snitch dorada",
+      "explain": "La Snitch dorada es la pelota que el Buscador debe atrapar para terminar el juego."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Cuál es el nombre de la gata de Argus Filch?",
+      "options": [
+        "Norris",
+        "Hedwig",
+        "Fang",
+        "Sra. Pringle"
+      ],
+      "answer": "Norris",
+      "explain": "La Señora Norris es la gata que ayuda a Filch a vigilar a los alumnos."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Cómo se llama el banco de los magos?",
+      "options": [
+        "Gringotts",
+        "Hogwarts",
+        "Caldero Chorreante",
+        "Olivanders"
+      ],
+      "answer": "Gringotts",
+      "explain": "Gringotts es el banco dirigido por gnomos donde los magos guardan su dinero."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué regalo le hace Hagrid a Harry por su cumpleaños?",
+      "options": [
+        "Una varita",
+        "Una lechuza",
+        "Un sapo",
+        "Un libro"
+      ],
+      "answer": "Una lechuza",
+      "explain": "Hagrid le regala a Harry una hermosa lechuza blanca llamada Hedwig."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Qué hay en el núcleo de la varita de Harry?",
+      "options": [
+        "Pelo de unicornio",
+        "Fibra de corazón de dragón",
+        "Pluma de fénix",
+        "Escama de sirena"
+      ],
+      "answer": "Pluma de fénix",
+      "explain": "La varita de Harry contiene una pluma de fénix, la misma que dio otra pluma para la varita de Voldemort."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿En qué andén se toma el Expreso de Hogwarts?",
+      "options": [
+        "Andén 10",
+        "Andén 9 y 3/4",
+        "Andén 4",
+        "Andén 7 y medio"
+      ],
+      "answer": "Andén 9 y 3/4",
+      "explain": "Para ir a Hogwarts, los alumnos deben atravesar la barrera entre los andenes 9 y 10."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿A qué casa pertenece Ron Weasley?",
+      "options": [
+        "Slytherin",
+        "Hufflepuff",
+        "Gryffindor",
+        "Ravenclaw"
+      ],
+      "answer": "Gryffindor",
+      "explain": "Al igual que toda su familia, Ron es seleccionado para la casa Gryffindor."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Cómo se llama el espejo que muestra el deseo más profundo del corazón?",
+      "options": [
+        "Espejo de Oesed",
+        "Espejo de Almas",
+        "Espejo de Deseos",
+        "Espejo Mágico"
+      ],
+      "answer": "Espejo de Oesed",
+      "explain": "El espejo de Oesed (deseo al revés) muestra el más profundo y desesperado deseo del corazón."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué criatura sueltan en el colegio durante la fiesta de Halloween?",
+      "options": [
+        "Un dragón",
+        "Un trol",
+        "Un vampiro",
+        "Un perro de tres cabezas"
+      ],
+      "answer": "Un trol",
+      "explain": "El profesor Quirrell anuncia que hay un trol en las mazmorras durante la cena de Halloween."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Quién es el creador de la Piedra Filosofal?",
+      "options": [
+        "Albus Dumbledore",
+        "Nicolas Flamel",
+        "Gellert Grindelwald",
+        "Severus Snape"
+      ],
+      "answer": "Nicolas Flamel",
+      "explain": "Nicolas Flamel es el único fabricante conocido de la Piedra Filosofal."
+    },
+    {
+      "type": "so",
+      "category": "Criaturas",
+      "question": "¿Qué vigila la trampilla del tercer piso?",
+      "options": [
+        "Un dragón",
+        "Un trol",
+        "Un perro de tres cabezas",
+        "Un esfinge"
+      ],
+      "answer": "Un perro de tres cabezas",
+      "explain": "Fluffy, un perro gigante de tres cabezas, vigila la entrada a la cámara de la Piedra."
+    },
+    {
+      "type": "so",
+      "category": "Quidditch",
+      "question": "¿Qué posición juega Harry Potter en su equipo?",
+      "options": [
+        "Cazador",
+        "Guardián",
+        "Buscador",
+        "Golpeador"
+      ],
+      "answer": "Buscador",
+      "explain": "Harry es el buscador más joven de Gryffindor en un siglo."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué objeto de su padre recibe Harry en Navidad?",
+      "options": [
+        "Un álbum de fotos",
+        "Una capa de invisibilidad",
+        "Una varita vieja",
+        "Un mapa"
+      ],
+      "answer": "Una capa de invisibilidad",
+      "explain": "Harry recibe la capa de invisibilidad de su padre como un regalo anónimo."
+    },
+    {
+      "type": "so",
+      "category": "Criaturas",
+      "question": "¿Cómo se llama el dragón que Hagrid consigue ilegalmente?",
+      "options": [
+        "Norberto",
+        "Colacuerno",
+        "Fang",
+        "Aragog"
+      ],
+      "answer": "Norberto",
+      "explain": "Hagrid gana un huevo de dragón (un Ridgeback noruego) y lo llama Norberto."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Quién es el director de la casa Gryffindor?",
+      "options": [
+        "Snape",
+        "Flitwick",
+        "McGonagall",
+        "Sprout"
+      ],
+      "answer": "McGonagall",
+      "explain": "La profesora McGonagall es la jefa de la casa de los valientes, Gryffindor."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Qué sangre te mantiene vivo incluso si estás al borde de la muerte?",
+      "options": [
+        "Sangre de dragón",
+        "Sangre de unicornio",
+        "Sangre de fénix",
+        "Sangre de gigante"
+      ],
+      "answer": "Sangre de unicornio",
+      "explain": "Beber sangre de unicornio salva la vida, pero a cambio de una vida maldita."
+    },
+    {
+      "type": "so",
+      "category": "Final",
+      "question": "¿Qué profesor intentaba realmente robar la piedra?",
+      "options": [
+        "Snape",
+        "Quirrell",
+        "Lockhart",
+        "Sprout"
+      ],
+      "answer": "Quirrell",
+      "explain": "Aunque Harry sospechaba de Snape, el profesor Quirrell era quien servía a Voldemort."
+    },
+    {
+      "type": "so",
+      "category": "Final",
+      "question": "¿Dónde se escondía Voldemort físicamente en el colegio?",
+      "options": [
+        "En el bosque",
+        "En el turbante de Quirrell",
+        "En el diario",
+        "En la oficina de Snape"
+      ],
+      "answer": "En el turbante de Quirrell",
+      "explain": "Voldemort compartía el cuerpo de Quirrell, oculto tras su turbante."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué objeto decide a qué casa va cada alumno?",
+      "options": [
+        "La varita",
+        "El Sombrero Seleccionador",
+        "El libro de nombres",
+        "Dumbledore"
+      ],
+      "answer": "El Sombrero Seleccionador",
+      "explain": "El Sombrero Seleccionador se coloca en la cabeza de los alumnos para elegir su casa."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Cómo se llama el perro de Hagrid?",
+      "options": [
+        "Fluffy",
+        "Fang",
+        "Norberto",
+        "Buckbeak"
+      ],
+      "answer": "Fang",
+      "explain": "Fang es el gran perro gran danés (o jabalinero) que acompaña siempre a Hagrid."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Cómo se llama el fantasma de la casa Gryffindor?",
+      "options": [
+        "Barón Sanguinario",
+        "Fraile Gordo",
+        "Nick Casi Decapitado",
+        "Dama Gris"
+      ],
+      "answer": "Nick Casi Decapitado",
+      "explain": "Sir Nicholas de Mimsy-Porpington es el fantasma oficial de Gryffindor."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Quién es el mejor amigo de Harry en Hogwarts?",
+      "options": [
+        "Neville",
+        "Ron Weasley",
+        "Draco Malfoy",
+        "Seamus"
+      ],
+      "answer": "Ron Weasley",
+      "explain": "Ron es el primer amigo que Harry hace en el tren y su compañero inseparable."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué niña es conocida por ser la más inteligente y mandona de su curso?",
+      "options": [
+        "Pansy Parkinson",
+        "Hermione Granger",
+        "Lavender Brown",
+        "Ginny Weasley"
+      ],
+      "answer": "Hermione Granger",
+      "explain": "Hermione destaca desde el principio por su gran inteligencia y conocimiento de los libros."
+    },
+    {
+      "type": "so",
+      "category": "Dinero",
+      "question": "¿Cómo se llama la moneda de oro de los magos?",
+      "options": [
+        "Sickle",
+        "Knut",
+        "Galeón",
+        "Libra"
+      ],
+      "answer": "Galeón",
+      "explain": "El Galeón es la moneda de oro, seguida por el Sickle de plata y el Knut de bronce."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿En qué se convierte la cerilla en la primera clase de Transformaciones?",
+      "options": [
+        "En un clavo",
+        "En una aguja",
+        "En un alfiler",
+        "En una llave"
+      ],
+      "answer": "En una aguja",
+      "explain": "La profesora McGonagall pide a los alumnos que transformen una cerilla en una aguja."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué ve Harry en el Espejo de Oesed la primera vez?",
+      "options": [
+        "A él mismo con la copa",
+        "A su familia",
+        "Mucho oro",
+        "A Dumbledore"
+      ],
+      "answer": "A su familia",
+      "explain": "Harry ve a sus padres y a toda su familia rodeándolo detrás de su reflejo."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué planta atrapa a Harry, Ron y Hermione en las pruebas finales?",
+      "options": [
+        "Lazo del Diablo",
+        "Mandrágora",
+        "Tentácula Venenosa",
+        "Sauce Boxeador"
+      ],
+      "answer": "Lazo del Diablo",
+      "explain": "El Lazo del Diablo es una planta que atrapa a quienes caen en ella y se combate con luz."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Quién gana la partida de ajedrez gigante?",
+      "options": [
+        "Harry",
+        "Hermione",
+        "Ron",
+        "Dumbledore"
+      ],
+      "answer": "Ron",
+      "explain": "Ron demuestra su gran habilidad táctica sacrificándose para que Harry pueda avanzar."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Qué le sucedió a la cámara 713 de Gringotts?",
+      "options": [
+        "Fue robada",
+        "Fue vaciada antes de un asalto",
+        "Tenía un dragón",
+        "Estaba llena de oro"
+      ],
+      "answer": "Fue vaciada antes de un asalto",
+      "explain": "Hagrid sacó el paquete sospechoso justo el día antes de que alguien intentara robarla."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Cuántos puntos pierde Gryffindor por culpa de Harry y sus amigos en la torre?",
+      "options": [
+        "50 puntos",
+        "100 puntos",
+        "150 puntos",
+        "200 puntos"
+      ],
+      "answer": "150 puntos",
+      "explain": "McGonagall les quita 50 puntos a cada uno (Harry, Hermione y Neville)."
+    },
+    {
+      "type": "so",
+      "category": "Quidditch",
+      "question": "¿Cómo se llama la escoba que Harry recibe de regalo?",
+      "options": [
+        "Barredora 5",
+        "Saeta de Fuego",
+        "Nimbus 2000",
+        "Cometa 260"
+      ],
+      "answer": "Nimbus 2000",
+      "explain": "La Nimbus 2000 era la escoba más rápida del momento cuando Harry entró al equipo."
+    },
+    {
+      "type": "so",
+      "category": "Criaturas",
+      "question": "¿Qué animal trajo Neville al colegio y pierde constantemente?",
+      "options": [
+        "Una rata",
+        "Un búho",
+        "Un sapo",
+        "Un gato"
+      ],
+      "answer": "Un sapo",
+      "explain": "Trevor es el sapo de Neville que siempre se está escapando."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Quién es el guardián de las llaves y terrenos de Hogwarts?",
+      "options": [
+        "Filch",
+        "Hagrid",
+        "Dumbledore",
+        "Snape"
+      ],
+      "answer": "Hagrid",
+      "explain": "Rubeus Hagrid es el guardabosques y guardián de las llaves de Hogwarts."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué prueba debe superar Harry usando su habilidad de vuelo?",
+      "options": [
+        "Esquivar Bludgers",
+        "Atrapar una llave alada",
+        "Cruzar un aro de fuego",
+        "Luchar contra un dragón"
+      ],
+      "answer": "Atrapar una llave alada",
+      "explain": "Harry debe montar una escoba para atrapar la llave correcta entre cientos de llaves voladoras."
+    },
+    {
+      "type": "so",
+      "category": "Final",
+      "question": "¿Por qué Quirrell no podía tocar a Harry?",
+      "options": [
+        "Por un hechizo de Snape",
+        "Por la protección del amor de su madre",
+        "Porque Harry era un Horrocrux",
+        "Por la varita de saúco"
+      ],
+      "answer": "Por la protección del amor de su madre",
+      "explain": "El sacrificio de Lily dejó en Harry una marca de amor que Quirrell (y Voldemort) no soportan."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué dulces coleccionan los niños magos por sus cromos?",
+      "options": [
+        "Grageas de todos los sabores",
+        "Ranas de chocolate",
+        "Varitas de regaliz",
+        "Chicles mágicos"
+      ],
+      "answer": "Ranas de chocolate",
+      "explain": "Las ranas de chocolate vienen con cromos de magos y brujas famosos."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Quién es el fantasma de Slytherin?",
+      "options": [
+        "Nick Casi Decapitado",
+        "El Barón Sanguinario",
+        "La Dama Gris",
+        "Peeves"
+      ],
+      "answer": "El Barón Sanguinario",
+      "explain": "El Barón Sanguinario es el único a quien Peeves el poltergeist respeta."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Qué asignatura da el profesor Flitwick?",
+      "options": [
+        "Transformaciones",
+        "Pociones",
+        "Encantamientos",
+        "Herbología"
+      ],
+      "answer": "Encantamientos",
+      "explain": "El profesor Flitwick es el maestro de Encantamientos y jefe de la casa Ravenclaw."
+    },
+    {
+      "type": "so",
+      "category": "Escuela",
+      "question": "¿Cuál es el hechizo para hacer levitar objetos?",
+      "options": [
+        "Alohomora",
+        "Wingardium Leviosa",
+        "Expelliarmus",
+        "Lumos"
+      ],
+      "answer": "Wingardium Leviosa",
+      "explain": "Wingardium Leviosa es el encantamiento que aprenden para hacer flotar una pluma."
+    },
+    {
+      "type": "so",
+      "category": "Final",
+      "question": "¿Quién gana la Copa de las Casas al final del año?",
+      "options": [
+        "Slytherin",
+        "Gryffindor",
+        "Ravenclaw",
+        "Hufflepuff"
+      ],
+      "answer": "Gryffindor",
+      "explain": "Gracias a los puntos de última hora otorgados por Dumbledore, Gryffindor supera a Slytherin."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Cuántos puntos le da Dumbledore a Neville por enfrentarse a sus amigos?",
+      "options": [
+        "5 puntos",
+        "10 puntos",
+        "20 puntos",
+        "50 puntos"
+      ],
+      "answer": "10 puntos",
+      "explain": "Dumbledore premia el valor de Neville con 10 puntos, dándole la victoria a su casa."
+    },
+    {
+      "type": "so",
+      "category": "Personajes",
+      "question": "¿Qué le dice Dumbledore a Harry que ve en el espejo de Oesed?",
+      "options": [
+        "A su familia",
+        "Un par de calcetines",
+        "La Piedra Filosofal",
+        "A él mismo ganando"
+      ],
+      "answer": "Un par de calcetines",
+      "explain": "Dumbledore le miente a Harry diciendo que se ve a sí mismo con un par de calcetines de lana."
+    },
+    {
+      "type": "so",
+      "category": "Mundo Mágico",
+      "question": "¿Cómo se llama la calle donde viven los Dursley?",
+      "options": [
+        "Privet Drive",
+        "Magnolia Road",
+        "Grimmauld Place",
+        "Callejón Diagon"
+      ],
+      "answer": "Privet Drive",
+      "explain": "La familia Dursley vive en Privet Drive, una calle muy normal."
+    }
+  ]
+}
